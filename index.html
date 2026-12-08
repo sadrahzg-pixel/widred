@@ -34,7 +34,7 @@ button,a.btn{display:block;width:100%;margin-top:14px;padding:16px;background:#e
 <script>
 const T={fa:{sub:'ویدیوی ۱۵ ثانیه‌ای با کیفیت ۷۲۰',ph:'توضیح ویدیو را بنویسید...',go:'کپی توضیح و رفتن به ساخت ویدیو',info:'متن خود را بنویسید، دکمه را بزنید، متن کپی می‌شود و به سرویس رایگان ساخت ویدیو می‌روید. آنجا متن را بچسبانید.',dir:'rtl'},en:{sub:'15-second videos in 720p',ph:'Describe your video...',go:'Copy prompt and open video maker',info:'Write your prompt, tap the button, it gets copied and opens a free video generator. Paste it there.',dir:'ltr'}};
 function setLang(l){const t=T[l];document.documentElement.dir=t.dir;document.documentElement.lang=l;sub.textContent=t.sub;prompt.placeholder=t.ph;go.textContent=t.go;info.textContent=t.info}
-function copyGo(){navigator.clipboard.writeText(prompt.value).finally(()=>{window.open('https://huggingface.co/spaces/Wan-AI/Wan2.1','_blank')})}
+function copyGo(){navigator.clipboard.writeText(prompt.value).finally(()=>{window.open('https://freecreate.app/ai-video-generator-free','_blank')})}
 </script>
 </body>
 </html>
